@@ -1,0 +1,16 @@
+body{
+  margin: 0;
+  background-color: black;
+  height: 100vh;
+}
+
+span{
+  height: 100px;
+  width: 100px;
+  background: url("https://cdn-icons-png.flaticon.com/128/17069/17069463.png");
+  background-size: cover;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
